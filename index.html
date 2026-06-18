@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaushlendra Pandey — Web Developer</title>
+  <meta name="description" content="Portfolio of Kaushlendra Pandey, IT student and web developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="logo">Kaushlendra Pandey</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <span class="hero-pill reveal">IT Student &amp; Web Developer</span>
+      <div class="hero-name-row reveal reveal-delay-1">
+        <img src="assets/profile.jpg" alt="Kaushlendra Pandey" class="hero-avatar">
+        <h1 class="hero-title">Kaushlendra<br><span class="accent">Pandey</span></h1>
+      </div>
+      <p class="hero-sub reveal reveal-delay-2">Motivated IT student applying programming, web development and problem-solving skills to build real-world solutions.</p>
+      <div class="hero-cta reveal reveal-delay-3">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Contact Me</a>
+        <a href="https://github.com/Kaushlendra123456" target="_blank" class="btn-ghost">GitHub</a>
+        <a href="https://linkedin.com/in/Kaushlendra-pandey-730520322" target="_blank" class="btn-ghost">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + SKILLS -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <span class="section-pill">About</span>
+          <h2 class="section-title">Who I am</h2>
+          <p class="about-desc">Motivated IT student seeking an entry-level opportunity to apply programming, web development and problem-solving skills while contributing to organizational growth and gaining professional experience.</p>
+        </div>
+        <div class="skills-block reveal reveal-delay-1">
+          <span class="section-pill">Skills</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="skills-grid">
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">Git / GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-pill">Projects</span>
+        <h2 class="section-title">What I've built</h2>
+      </div>
+      <div class="tabs reveal">
+        <button class="tab-btn active" data-tab="all">All</button>
+        <button class="tab-btn" data-tab="web">Web</button>
+        <button class="tab-btn" data-tab="systems">Systems</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card reveal" data-category="web">
+          <div class="card-top">
+            <div class="card-icon">🎥</div>
+            <div>
+              <span class="card-type">Web App</span>
+              <h3 class="card-title">Video Calling App</h3>
+            </div>
+          </div>
+          <p class="card-desc">Real-time video calling application built for seamless peer-to-peer communication.</p>
+          <div class="card-actions"><a href="#" class="btn-card">View Project</a></div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-1" data-category="web">
+          <div class="card-top">
+            <div class="card-icon">🌐</div>
+            <div>
+              <span class="card-type">Web App</span>
+              <h3 class="card-title">Django Website</h3>
+            </div>
+          </div>
+          <p class="card-desc">Dynamic web application built using Django with clean UI and database integration.</p>
+          <div class="card-actions"><a href="#" class="btn-card">View Project</a></div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2" data-category="systems">
+          <div class="card-top">
+            <div class="card-icon">🔌</div>
+            <div>
+              <span class="card-type">Systems</span>
+              <h3 class="card-title">Java Socket Programming</h3>
+            </div>
+          </div>
+          <p class="card-desc">Client-server communication system using Java sockets for real-time data exchange.</p>
+          <div class="card-actions"><a href="#" class="btn-card">View Project</a></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-pill">Achievements</span>
+        <h2 class="section-title">Milestones</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal">
+          <div class="ach-icon">🏆</div>
+          <div class="ach-content">
+            <h3>Story Writing Competition Winner</h3>
+            <p>Secured First Rank at 58th Youth Festival, University of Mumbai (August 2025)</p>
+          </div>
+        </div>
+        <div class="achievement-card reveal reveal-delay-1">
+          <div class="ach-icon">📄</div>
+          <div class="ach-content">
+            <h3>Research Paper Presentation</h3>
+            <p>Presented research paper at International Student Research Conference 2025</p>
+          </div>
+        </div>
+        <div class="achievement-card reveal reveal-delay-2">
+          <div class="ach-icon">💡</div>
+          <div class="ach-content">
+            <h3>Hackathon Participation</h3>
+            <p>Participated in Smart India Hackathon &amp; Gen AI Exchange Hackathon</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="section" id="certificates">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-pill">Certificates</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+      <div class="certs-grid">
+
+        <a href="assets/cert_youth_festival.jpg" target="_blank" class="cert-card reveal">
+          <div class="cert-preview">
+            <img src="assets/cert_youth_festival.jpg" alt="Youth Festival Certificate">
+          </div>
+          <div class="cert-info">
+            <span class="cert-type">Image</span>
+            <h3>Youth Festival — Certificate of Merit</h3>
+            <p>University of Mumbai, August 2025</p>
+          </div>
+        </a>
+
+        <a href="assets/cert_research_conference.jpg" target="_blank" class="cert-card reveal reveal-delay-1">
+          <div class="cert-preview">
+            <img src="assets/cert_research_conference.jpg" alt="Research Conference Certificate">
+          </div>
+          <div class="cert-info">
+            <span class="cert-type">Image</span>
+            <h3>Students' Research Conference</h3>
+            <p>Certificate of Participation, September 2025</p>
+          </div>
+        </a>
+
+        <a href="assets/cert_aavishkar.pdf" target="_blank" class="cert-card reveal reveal-delay-2">
+          <div class="cert-preview cert-pdf">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">PDF</span>
+          </div>
+          <div class="cert-info">
+            <span class="cert-type">PDF</span>
+            <h3>Aavishkar — Research Convention</h3>
+            <p>Certificate of Participation, December 2025</p>
+          </div>
+        </a>
+
+        <a href="assets/cert_project_management.pdf" target="_blank" class="cert-card reveal">
+          <div class="cert-preview cert-pdf">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">PDF</span>
+          </div>
+          <div class="cert-info">
+            <span class="cert-type">PDF</span>
+            <h3>NPTEL — Project Management</h3>
+            <p>Elite Certification, IIT Roorkee (76%), Feb–Apr 2026</p>
+          </div>
+        </a>
+
+        <a href="assets/cert_web_design.pdf" target="_blank" class="cert-card reveal reveal-delay-1">
+          <div class="cert-preview cert-pdf">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">PDF</span>
+          </div>
+          <div class="cert-info">
+            <span class="cert-type">PDF</span>
+            <h3>Web Design &amp; Development</h3>
+            <p>Certificate of Merit, KES Shroff College, 2024–25</p>
+          </div>
+        </a>
+
+        <a href="assets/cert_hindi_journalism.pdf" target="_blank" class="cert-card reveal reveal-delay-2">
+          <div class="cert-preview cert-pdf">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">PDF</span>
+          </div>
+          <div class="cert-info">
+            <span class="cert-type">PDF</span>
+            <h3>Hindi Journalism</h3>
+            <p>Certificate of Merit, KES Shroff College, 2024–25</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section class="section section-resume" id="resume">
+    <div class="container">
+      <div class="resume-box reveal">
+        <div class="resume-left">
+          <span class="section-pill">Resume</span>
+          <h2 class="section-title">My Resume</h2>
+          <p class="resume-desc">Education, skills and projects — all in one place.</p>
+        </div>
+        <a href="assets/My_Resume.pdf" target="_blank" class="btn-resume">View Resume →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <span class="section-pill">Contact</span>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="contact-sub">Have an opportunity or want to connect? Reach out directly.</p>
+          <p class="contact-detail">📞 +91 9648116266</p>
+          <p class="contact-detail">📧 kaushlendrapbh2023@gmail.com</p>
+          <div class="socials">
+            <a href="https://github.com/Kaushlendra123456" target="_blank" class="social-link">GitHub</a>
+            <a href="https://linkedin.com/in/Kaushlendra-pandey-730520322" target="_blank" class="social-link">LinkedIn</a>
+          </div>
+        </div>
+        <div class="contact-right reveal reveal-delay-1">
+          <div class="contact-card">
+            <p class="contact-card-text">Feel free to reach out via email or connect on LinkedIn. Always open to new opportunities and collaborations.</p>
+            <a href="mailto:kaushlendrapbh2023@gmail.com" class="btn-primary" style="display:inline-block;margin-top:16px;">Send an Email →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Kaushlendra Pandey</span>
+      <a href="https://github.com/Kaushlendra123456" target="_blank" class="footer-link">GitHub →</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
