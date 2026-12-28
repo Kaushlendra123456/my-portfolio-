@@ -79,7 +79,6 @@ body {
   transition:color var(--transition),background var(--transition);
 }
 .nav-links a:hover { color:var(--blue); background:var(--blue-soft); }
-<<<<<<< HEAD
 .nav-universe {
   color:var(--blue-dark) !important;
   border:1px solid var(--blue-border);
@@ -90,8 +89,6 @@ body {
 .nav-universe:hover { color:#fff !important; background:var(--blue) !important; }
 .about-universe-link { color:var(--blue-dark); font-weight:600; text-decoration:none; }
 .about-universe-link:hover { text-decoration:underline; }
-=======
->>>>>>> 5f48fa4dd4a5a1a0802e5660c6327ec3831df0b2
 
 .hamburger {
   display:none; flex-direction:column; gap:5px;
